@@ -1,0 +1,26 @@
+.row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin-bottom: 1rem;
+}
+@media (max-width: 600px) { .row { grid-template-columns: 1fr; } }
+.panel {
+  background: var(--bg-card);
+  border: 0.5px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 1.25rem;
+}
+.panelHeader { margin-bottom: 1rem; }
+.panelTitle { font-size: 13px; font-weight: 500; }
+.empty { font-size: 13px; color: var(--text-tertiary); text-align: center; padding: 2rem 0; }
+.legend {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  margin-top: 10px;
+  font-size: 12px;
+  color: var(--text-secondary);
+}
+.legendItem { display: flex; align-items: center; gap: 5px; }
+.dot { width: 10px; height: 10px; border-radius: 2px; display: inline-block; }
